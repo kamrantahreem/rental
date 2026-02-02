@@ -1,0 +1,1218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=directions_car" />
+<link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+    <style>
+        body{
+            background-image: url(carbg.jpg);
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+            background-blend-mode: multiply;
+            background-repeat: no-repeat;
+          font-family: Arial, sans-serif;
+        
+        }
+      .navbar-nav{
+        gap: 10px;
+        font-size: 14px;
+        font-weight: 700;
+      
+       
+      }
+      .navbar{
+        position: relative;
+      }
+      .navbar::after{
+        content: "";
+       position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 0%;
+       height: 2px;
+       background-color: #ffc107;
+       transition: width 0.3s ease-in-out;
+      }
+       
+      .navbar:hover::after{
+        width: 100%;
+      }
+
+
+     .nav-link:hover {
+     color: white !important;
+      }
+      .logo-space{
+        padding-left: 40px;
+      }
+.container-bg{
+  background-image: url(carouselbg.webp);
+height: 600px;
+background-color: rgba(0, 0, 0, 0.8);
+background-size: cover;
+background-blend-mode: multiply;
+background-attachment: fixed;
+
+}
+@media screen and (max-width:425px) {
+  .background h1{
+    font-size: 20px;
+  
+  }
+  .background p{
+      font-size: 12px;
+    }
+    .search-form{
+      font-size: 12px;
+    }
+    .hp h2{
+      font-size: 20px;
+    }
+    .hp p{
+      font-size: 12px;
+    }
+  .book-card h2{
+    font-size: 20px;
+  }
+  .lg h4{
+    font-size: 15px;
+  }
+  .lg p{
+    font-size: 12px;
+  }
+.carim img{
+  max-height: 90%;
+}
+.carinfo h2{
+  font-size: 27px !important;
+}
+.carinfo p{
+  font-size: 12px !important;
+}
+.line h2{
+  font-size: 20px !important;
+}
+.counter-section{
+  font-size: 12px;
+}
+.race1 h3{
+  font-size: 20px !important;
+}
+.race1 h1{
+  font-size: 25px !important;
+}
+.race1 p{
+  font-size: 12px;
+}
+.pp{
+  font-size: 20px;
+}
+.testimonials h2{
+  font-size: 26px !important;
+}
+.form h2{
+  font-size: 25px !important;
+}
+.form input{
+  font-size: 12px !important;
+}
+}
+.background{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+padding-top: 200px;
+
+}
+.background {
+  animation: fadeSlideUp 1s ease-out forwards;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+@keyframes fadeSlideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.carbrand, .cartype, .price {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: dropdownFade 0.6s ease-out forwards;
+}
+
+.carbrand { animation-delay: 0.2s; }
+.cartype  { animation-delay: 0.4s; }
+.price    { animation-delay: 0.6s; }
+
+@keyframes dropdownFade {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.form-wrapper select option{
+  background: rgba(0, 0, 0, 0.9);
+}
+.search-form-btn input[type="submit"] {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.search-form-btn input[type="submit"]:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 193, 7, 0.6); 
+}
+
+.search-form{
+  flex-wrap: wrap;
+  gap: 5px;
+  font-family: 'Times New Roman', Times, serif;
+  justify-content: center;
+padding: 20px 20px 0 20px;
+    border-radius: 5px;
+}
+@media screen and (max-width:641px) {
+  .form-wrapper{
+flex-wrap: wrap;
+gap: 20px;
+  }
+}
+.form-wrapper{
+  gap: 5px;
+  font-family: 'Times New Roman', Times, serif;
+  justify-content: center;
+}
+.carbrand ,.cartype, .price, .search-form-btn, select{
+ background-color: transparent;
+ color: #ffc107;
+ border: 1px solid white ;
+  
+}
+.search-form-btn input[type="submit"]{
+   background-color: #ffc107 ;
+   color: black;
+   font-weight: 700;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 12px 32px rgba(255, 193, 7, 0.1);
+  padding: 2rem;
+  color: #fff;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 16px 40px rgba(255, 193, 7, 0.4);
+}
+
+.glass-card h5 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #ffc107;
+  margin-bottom: 0.75rem;
+  padding-top: 10px;
+}
+
+.glass-card p {
+  font-size: 1rem;
+  color: #eee;
+}
+.hp{
+  text-align: center;
+  color: #fff;
+background-color: rgba(0, 0, 0, 0.8);
+}
+.glass-card img{
+  height: 150px;
+}
+.about-section {
+  background: linear-gradient(135deg, #111, rgb(50, 54, 58));
+  overflow: hidden;
+font-size: 16px;
+margin-top: 130px;
+}
+
+.splash{
+  background-image: url(splash1.jpg);
+  background-color: rgba(0, 0, 0, 0.9);
+  background-blend-mode: multiply;
+background-size: cover;
+background-position: center;
+  background-repeat: no-repeat;
+
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top left, rgba(255,193,7,0.1), transparent 70%);
+  z-index: 0;
+}
+.lead{
+  font-size: 16px;
+}
+.about-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+.about-image-wrapper {
+  position: relative;
+  display: inline-block;clip-path: polygon(20% 0%, 80% 0%, 100% 20%, 100% 80%, 80% 100%, 20% 100%, 0% 80%, 0% 20%);
+
+
+}
+
+.pulse-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120px;
+  height: 120px;
+  border: 2px solid rgba(146, 117, 28, 0.5);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation: pulse 2s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0% { transform: translate(-50%, -50%) scale(1); opacity: 0.6; }
+  50% { transform: translate(-50%, -50%) scale(1.2); opacity: 0.3; }
+  100% { transform: translate(-50%, -50%) scale(1); opacity: 0.6; }
+}
+.card1{
+ color: #eee;
+ background-image: url(book.jpg);
+ background-position: center;
+ background-size: cover;
+ background-blend-mode: multiply;
+ background-color: rgba(0, 0, 0, 0.9);
+ box-shadow: 10px 10px 20px -5px rgba(138,143,38,0.45);
+-webkit-box-shadow: 10px 10px 20px -5px rgba(138,143,38,0.45);
+-moz-box-shadow: 10px 10px 20px -5px rgba(138,143,38,0.45);
+
+}
+.card1:hover{
+  transform: scale(1.1);
+  transition: transform ease-in-out 0.5s;
+}
+.card1:hover .material-symbols-outlined{
+ color: #eee;
+}
+
+.material-symbols-outlined{
+  font-size: 50px;
+  color: #ffc107;
+  text-align: start;
+  padding-left: 10px;
+}
+.clip{
+  font-size: 20px;
+  text-align: end;
+  padding-right: 10px;
+  clip-path: polygon(25% 0%, 100% 0%, 100% 100%, 25% 100%, 0% 50%);
+  background-color: white;
+color: #ffc107;
+font-weight: 700;
+margin-left: 93px;
+text-shadow:2px 2px rgba(0,0,0,0.6);
+
+}
+@media screen and (max-width: 375px) {
+    .carim img {
+        max-height: 80%;
+    }
+}
+@media screen and (max-width: 320px) {
+    .carim img {
+        max-height: 70%;
+    }
+}
+.book-card{
+  padding-top: 150px;
+  padding-bottom: 100px;
+  h2{
+    padding-bottom: 30px;
+  }
+}
+.book-card h5, .book-card h2{
+  color: #eee;
+  background-color: rgba(0,0,0,0.9);
+}
+.lg{
+ display: flex;
+ flex-direction: column;
+ gap: 15px;
+ padding-top: 30px;
+ padding-bottom: 30px;
+}
+.card1 h4{
+  color: #ffc107;
+}
+.carim{
+  height: 550px;
+width: fit-content;
+
+}
+.carim img{
+  height: 550px;
+  border-radius: 10px;
+}
+.carinfo h6{
+color: #ffc107;
+font-weight: 800;
+  span{
+    color: red;
+    font-size: 23px;
+  }
+}
+.carinfo h2{
+  color: #eee;
+  font-weight: 700;
+  font-size: 40px;
+  
+}
+.carinfo p{
+  color: white;
+  font-size: 18px;
+}
+.line{
+  background-color: rgb(55, 60, 63);
+  border-radius: 30px;
+  padding: 20px;
+  margin-left: -200px;
+margin-right: -30px;
+}
+.line h2{
+  font-size: 25px;
+}
+.line i{
+  font-size: 40px;
+  color: #ffc107;
+  
+}
+.counter-section{
+  padding-top: 70px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  font-size: 20px;
+  color: #eee;
+}
+
+.count{
+  color: #ffc107;
+}
+.padding{
+  padding-top: 100px;
+  padding-bottom: 100px;
+  background-color: rgba(0, 0, 0, 0.8);
+ 
+}
+@media screen and (max-width: 991px) {
+  .line{
+    flex-wrap: wrap;
+    margin-left: 0;
+    margin-right: 0;
+    gap: 20px;
+  }
+}
+.race{
+  background-image: url(race.jpg);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  height: 400px;
+  background-color: rgba(0, 0, 0, 0.7);
+  background-blend-mode: multiply;
+}
+.race1{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+color: #eee;
+height: 400px;
+.pp{
+  padding-top: 40px;
+  display: flex;
+  gap: 30px;
+  
+}
+h1{
+  font-size: 60px;
+  padding-bottom: 30px;
+}
+p{ text-align: center;
+
+}
+h3{
+  color: #ffc107;
+  font-size: 30px;
+  span{
+    color: red;
+    font-size: 30px;
+  }
+}
+.btn{
+  color: black;
+  background-color: #ffc107;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+.btn:hover{
+  background-color: transparent;
+  color: #eee;
+}
+}
+.testimonials{
+  padding-top: 100px;
+  padding-bottom: 100px;
+  background-color: rgba(0, 0, 0, 0.7);
+  h6{
+    color: #ffc107;
+    font-weight: 800;
+  }
+  h2{
+    font-size: 50px;
+  }
+}
+.test{
+.stars{
+  font-size: 28px;
+  padding-top: 30px;
+  margin-bottom: -41px;
+  margin-left: 193px;
+  color: #ffc107;
+}
+i{
+  color: black;
+  padding-top: 16px;
+  font-size: 24px;
+}
+img{
+  height: 30px;
+  border-radius: 30px;
+ align-self: flex-start;
+padding-left: 16px;
+ 
+}
+p{
+  color: #000;
+  padding: 10px;
+  font-size: 14px;
+}
+}
+@media screen and (max-width: 1199px) {
+  .test .stars{
+  margin-left: 131px;
+  }
+}
+
+@media screen and (max-width: 1199px) {
+    .test .stars {
+        margin-left: 69px;
+    }
+}
+@media screen and (max-width: 767px) {
+    .test .stars {
+        margin-left: 349px;
+        font-size: 35px
+    }
+    .words p{
+      font-size: 13px;
+    }
+}
+@media screen and (max-width: 527px) {
+    .test .stars {
+       
+        margin-left: 303px;
+    }
+   @media screen and (max-width: 479px) {
+    .test .stars {
+       
+        margin-left:0;
+    }
+  }
+}
+.electric-warning-border {
+  border: 4px solid var(--bs-warning); /* Bootstrap warning color */
+  box-shadow: 0 0 12px var(--bs-warning), 0 0 24px rgba(255, 193, 7, 0.6);
+  border-radius: 1rem;
+  transition: box-shadow 0.3s ease-in-out;
+}
+.fire-text {
+  position: relative;
+  color: var(--bs-warning);
+  
+  animation: flicker 1.5s infinite;
+  text-shadow:
+    0 0 5px #ff9900,
+    0 0 10px #ff6600,
+    0 0 20px #ff3300,
+    0 0 30px #ff0000;
+}
+
+@keyframes flicker {
+  0%, 100% {
+    text-shadow:
+      0 0 5px #ff9900,
+      0 0 10px #ff6600,
+      0 0 20px #ff3300,
+      0 0 30px #ff0000;
+    transform: scale(1);
+  }
+  50% {
+    text-shadow:
+      0 0 8px #ffcc00,
+      0 0 16px #ff9900,
+      0 0 24px #ff6600,
+      0 0 36px #ff3300;
+
+  }
+}
+.about-image-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+}
+.car.glass-shine {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+}
+
+/* Light sweep shimmer */
+.car.glass-shine::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent 45%,
+    rgba(255, 255, 255, 0.3) 50%,
+    transparent 55%
+  );
+  animation: glassShine 3s linear infinite;
+  pointer-events: none;
+  z-index: 2;
+  border-radius: inherit;
+}
+
+@keyframes glassShine {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+/* Shine effect */
+.about-image-wrapper::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 40%,
+    rgba(255, 255, 255, 0.4) 50%,
+    rgba(255, 255, 255, 0) 60%
+  );
+  animation: glassShine 3s linear infinite;
+  pointer-events: none;
+  z-index: 2;
+  border-radius: inherit;
+}
+
+@keyframes glassShine {
+  0% {
+    left: -150%;
+  }
+  100% {
+    left: 150%;
+  }
+}
+
+.words:hover{
+  transform: scale(1.1);
+}
+.folded-rectangle {
+  --r: 40px; 
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+  aspect-ratio: 1.5;
+background-color: whitesmoke;
+  border-bottom-right-radius: var(--r);
+  mask:
+    radial-gradient(var(--r) at 0 0,#0000 100%,#000 calc(100% + 1px))
+    100% 0/var(--r) var(--r) no-repeat,
+    linear-gradient(#0000 var(--r),#000 0);
+}
+.gallery{
+  background-color: rgba(0, 0, 0, 0.8);
+  background-blend-mode: multiply;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 150px;
+  padding-bottom: 190px;
+  p{
+    padding-bottom: 50px;
+  }
+}
+
+.map{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+  color: #fff;
+  padding-bottom: 75px;
+ border-bottom: 1px solid grey;
+ background-image: url(bgcar.jpg);
+ background-size: cover;
+ background-attachment: fixed;
+ background-blend-mode: multiply;
+ background-color: rgba(0, 0, 0, 0.8);
+
+}
+.form{
+  height: 350px;
+ 
+  text-align: center;
+  h2{
+    font-size: 36px;
+    padding-bottom: 20px;
+    padding-top: 50px;
+ 
+  }
+ 
+}
+.form  input[type="text"]:focus,
+  input[type="email"]:focus,
+   input[type="tel"]:focus{
+border: 3px solid #ffc107;
+background: #ffc107;
+
+
+  }
+  .form input[type="submit"]{
+ color: black;
+ background-color: #ffc107;
+border-radius: 20px;
+ font-size: 14px;
+ padding: 10px;
+ border: none;
+}
+   @media screen and (max-width: 991px) {
+    .form textarea{
+     width: 60%;
+    }
+  }
+  @media screen and (max-width: 767px) {
+    .form textarea{
+     width: auto;
+    }
+  }
+   @media screen and (max-width: 434px) {
+    .form textarea{
+     width: 50%;
+    }
+  }
+     @media screen and (max-width: 390px) {
+    .form textarea{
+     width: 52%;
+    }
+  }
+  .quick{
+    a{
+      text-decoration: none;
+      color: rgb(116, 114, 114);
+    }
+    a:hover{
+      color: white;
+    }
+  }
+  .quicks{
+    p{
+      line-height: 1.1;
+      color: rgb(116, 114, 114);
+    }
+  }
+  .footer{
+    padding-top: 80px;
+    padding-bottom: 60px;
+  
+  }
+    </style>
+  </head>
+  <body>
+  <nav class="navbar navbar-expand-lg bg-transparent fs-6 ">
+  <div class="container-fluid">
+     <a class="navbar-brand" href="#">
+     <h3 class="text-white logo-space">Car<span class="text-warning">Rental</span></h3>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link text-warning" aria-current="page" href="#">Home</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link text-warning" href="#">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-warning" href="#">Services</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link text-warning" href="#">Pricing</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link text-warning" href="#">Cars</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link text-warning" href="#">Blog</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link text-warning" href="#">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container-fluid container-bg d-flex flex-column">
+<div class="background text-white text-center">
+<h1>Find Best Car & <span class="text-warning">Limousine</span></h1>
+<p>From as low as $10 per day with limited time offer discounts
+</p>
+</div>
+<div class="search-form d-flex">
+  <div class="form-wrapper d-flex">
+<div class="carbrand">
+    <select name="" id="brand" style="width: 200px; height: 30px;">
+    <option value="Any Brand">Any Brand</option>
+    <option value="Audi">Audi</option>
+    <option value="BMW">BMW</option>
+    <option value="Mercedes">Mercedes</option>
+    <option value="Porsche">Porche</option>
+    <option value="MINI">MINI</option>
+    <option value="Lexus">Lexus</option>
+  </select>
+</div>
+<div class="cartype">
+  <select name="" id="type" style="width: 200px; height: 30px">
+    <option value="Any Type">Any Type</option>
+    <option value="Coupe">Coupe</option>
+    <option value="Sedan">Sedan</option>
+    <option value="SUV">SUV</option>
+  </select>
+</div>
+<div class="price">
+  <select name="" id="price" style="width: 200px; height: 30px">
+    <option value="price low">Price Low to High</option>
+    <option value="price high">Price High to Low</option>
+    <option value="model">Sort By Model</option>
+    <option value="popularity">Sort By Popularity</option>
+    <option value="Review">Sort By Review Score</option>
+  </select>
+</div>
+  </div>
+
+<div class="search-form-btn">
+  <input type="submit" value="Search"  style="width: 200px;">
+</div>
+</div>
+</div>
+<div class="container py-5">
+  <div class="row g-4 hp">
+    <h2>First Class Car Rental & <span class="text-warning">Limousine Services</span></h2>
+    <p>We offer professional car rental & limousine services in our range of high-end vehicles</p>
+    <div class="col-md-4">
+      <div class="card h-100 text-white bg-dark shadow">
+        <div class="card-body glass-card">
+          <img src="limo.jpg" class="img-fluid" alt="...">
+          <h5 class="card-title">Luxury Limousine</h5>
+          <p class="card-text">AI chauffeur, ambient lighting, and privacy glass.</p>
+          <button type="button" class="btn btn-outline-warning w-100">Book Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 text-white bg-dark shadow">
+        <div class="card-body glass-card">
+          <img src="sedan.jpeg" class="img-fluid" alt="...">
+          <h5 class="card-title">Sedan</h5>
+          <p class="card-text">Biometric access and adaptive climate zones.</p>
+            <button type="button" class="btn btn-outline-warning w-100">Book Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 text-white bg-dark shadow">
+        <div class="card-body glass-card">
+          <img src="audi.jpg" class="img-fluid" alt="...">
+          <h5 class="card-title">Audi</h5>
+          <p class="card-text">Sporty, luxurious, or compact, right vehicle for every requirement.</p>
+            <button type="button" class="btn btn-outline-warning w-100">Book Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 text-white bg-dark shadow">
+        <div class="card-body glass-card">
+          <img src="bmw.jpg" class="img-fluid" alt="...">
+          <h5 class="card-title">BMW</h5>
+          <p class="card-text">Dive into new worlds with BMW, get inspired, and experience the unknown</p>
+            <button type="button" class="btn btn-outline-warning w-100">Book Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 text-white bg-dark shadow">
+        <div class="card-body glass-card">
+          <img src="porsche.png" class="img-fluid" alt="...">
+          <h5 class="card-title">Porsche</h5>
+          <p class="card-text">From epic road trips to handy how-tos, fuel your Porsche passion.</p>
+            <button type="button" class="btn btn-outline-warning w-100">Book Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 text-white bg-dark shadow">
+        <div class="card-body glass-card">
+          <img src="mercedes.jpg" class="img-fluid" alt="...">
+          <h5 class="card-title">Mercedes</h5>
+          <p class="card-text">The best or nothing. The world's most desirable luxury vehicles, since 1926.</p>
+            <button type="button" class="btn btn-outline-warning  w-100">Book Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container-fluid about-section py-5 text-white position-relative splash">
+  <div class="overlay"></div>
+
+  <div class="container position-relative">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <h2 class=" text-warning mb-3 fire-text">Driven by Luxury, Powered by Innovation</h2>
+        <p class="lead">
+          At <strong>CarRental</strong>, we blend cutting-edge technology with timeless elegance. Whether you're booking a limousine for a gala or a smart sedan for business travel, our fleet is curated to impress.
+        </p>
+        <ul class="list-unstyled mt-4">
+          <li><i class="bi bi-check-circle-fill text-warning me-2"></i> AI-assisted booking & smart filters</li>
+          <li><i class="bi bi-check-circle-fill text-warning me-2"></i> 24/7 chauffeur service</li>
+          <li><i class="bi bi-check-circle-fill text-warning me-2"></i> Executive, eco, and party vehicles</li>
+        </ul>
+        <p><a href="#" class="btn btn-warning mt-4">Explore Our Fleet</a> <a href="#" class="btn btn-warning mt-4">Book our services</a></p>
+      </div>
+
+      <div class="col-lg-6 text-center">
+        <div class="about-image-wrapper electric-warning-border">
+          <img src="cars.webp" alt="Luxury Car" class="img-fluid rounded-4 shadow-lg">
+          <div class="pulse-ring"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container book-card">
+  <div class="row text-center">
+    <h5><i class="fa-solid fa-car" style="color: #FFD43B;"></i> What We’re Offering</h5>
+    <h2>Services We’re Providing
+to Customers</h2>
+    <div class="col-md-3 d-flex flex-wrap">
+        <div class="card1">
+          <div class="lg">
+            <span class="material-symbols-outlined">directions_car</span>
+            <h4 class="clip">01</h4>
+          </div>
+          <h4>Corporate car rental</h4>
+          <p>Open multipy a green form lesser their from in made herb multiply</p>
+        </div>
+    </div>
+    <div class="col-md-3 d-flex flex-wrap">
+ <div class="card1">
+           <div class="lg">
+            <span class="material-symbols-outlined">directions_car</span>
+            <h4 class="clip">02</h4>
+          </div>
+          <h4>Car repair</h4>
+          <p>Open multipy a green form lesser their from in made herb multiply</p>
+        </div>
+    </div>
+       <div class="col-md-3 d-flex flex-wrap">
+ <div class="card1">
+           <div class="lg">
+            <span class="material-symbols-outlined">directions_car</span>
+            <h4 class="clip">03</h4>
+          </div>
+          <h4>Airport transfer</h4>
+          <p>Open multipy a green form lesser their from in made herb multiply</p>
+        </div>
+       </div>
+       <div class="col-md-3 d-flex flex-wrap">
+ <div class="card1">
+           <div class="lg">
+            <span class="material-symbols-outlined">directions_car</span>
+            <h4 class="clip">04</h4>
+          </div>
+          <h4>Fleet leasing</h4>
+          <p>Open multipy a green form lesser their from in made herb multiply</p>
+        </div>
+       </div>
+       
+     
+    </div>
+  </div>
+
+<div class="container padding">
+  <div class="row d-flex justify-content-center">
+    <div class="col-md-6  carim">
+      <img src="carimg.jpg" class="img-fluid" alt="...">
+    </div>
+    <div class="col-md-6 carinfo">
+      <h6><span>/// </span>Reliable Since Day One</h6>
+      <h2>Focused On Your Every Trip</h2>
+      <p>Volutpat ac vitae lectus eget sollicitudin massa. Habitant sagittis orci eu maecenas sit at at tempor sed. Massa congue odio risus nunc mi fermentum in.</p>
+      <div class="line d-flex">
+        <div class="time d-flex gap-4">
+          <i class="fa-solid fa-clock"></i>
+          <h2>On-Time Guarantee</h2>
+        </div>
+        <div class="location d-flex gap-4">
+          <i class="fa-solid fa-location-dot"></i>
+          <h2>Wide Coverage</h2>
+        </div>
+        <div class="inssurance d-flex gap-4">
+          <i class="fa-solid fa-shield-halved"></i>
+        <h2>Full Insurance</h2>
+        </div>
+      </div>
+      <div class="counter-section d-flex">
+  <div class="counter-box">
+    <div class="count" data-target="12000">0</div>
+    <div class="label">Daily Users</div>
+  </div>
+  <div class="counter-box">
+    <div class="count" data-target="250">0</div>
+    <div class="label">Partner Locations</div>
+  </div>
+  <div class="counter-box">
+    <div class="count" data-target="250">0</div>
+    <div class="label">City Coverage</div>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+<div class="container-fluid">
+  <div class="row">
+    <div class="race">
+      <div class="race1">
+      <h3><span>///</span> Ready to Roll <span>///</span></h3>
+      <h1>Book Your Car In Minutes</h1>
+      <p>Volutpat ac vitae lectus eget sollicitudin massa. Lorem ipsum dolor sit amet consectetur.</p>
+      <p> Habitant sagittis orci eu maecenas sit at at tempor sed.</p>
+      <p> Massa congue odio risus nunc</p>
+      <p class="pp"><button type="button" class="btn btn-outline-secondary">Book A Car</button>  <button type="button" class="btn btn-outline-secondary">See Car Options</button></p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container text-center text-white">
+  <div class="row testimonials">
+    <h6>Testimonials</h6>
+    <h2>What Clients Say!</h2>
+    <div class="col-md-4">
+      <div class="test">
+        <div class="stars">★★★★★</div>
+         <div class="words folded-rectangle">
+          <i class="fa-solid fa-quote-left"></i>
+          <p>Came in for walk-in inspection and oil change. Brown is delight to deal with. He took my car right in, and completed work in a short time. Highly recommend the shop.</p>
+          <img src="1-1.jpg" class="img-fluid" alt="...">
+         </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="test">
+         <div class="stars">★★★★★</div>
+          <div class="words folded-rectangle">
+            <i class="fa-solid fa-quote-left"></i>
+             <p>Came in for walk-in inspection and oil change. Brown is delight to deal with. He took my car right in, and completed work in a short time. Highly recommend the shop.</p>
+             <img src="1-1.jpg" class="img-fluid" alt="...">
+          </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="test">
+         <div class="stars">★★★★★</div>
+         <div class="words folded-rectangle">
+          <i class="fa-solid fa-quote-left"></i>
+           <p>Came in for walk-in inspection and oil change. Brown is delight to deal with. He took my car right in, and completed work in a short time. Highly recommend the shop.</p>
+           <img src="1-1.jpg" class="img-fluid" alt="...">
+         </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container-fluid gallery">
+  <div class="row text-center text-white">
+    <h3>Our <span class="text-warning fs-1">Gallery</span></h3>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Cumque laborum repudiandae provident.</p>
+<div class="col-md-4 d-flex flex-column">
+<div class="car glass-shine">
+  <img src="bmw.jpg" class="img-fluid" alt="...">
+</div>
+
+</div>
+<div class="col-md-4 d-flex flex-column">
+  <div class="car glass-shine">
+    <img src="whitecar.jpg" class="img-fluid" alt="...">
+  </div>
+ 
+</div>
+<div class="col-md-4 d-flex flex-column">
+ <div class="car glass-shine">
+   <img src="bluecar.avif" class="img-fluid " alt="...">
+ </div>
+  
+</div>
+  </div>
+</div>
+<div class="container-fluid map">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="form">
+        <h2>Write us & Get <span class="text-warning">Dream Car</span></h2>
+        <input type="text" name="" id="" placeholder="First and Last Name">
+        <input type="text" name="" id="" placeholder="Company Name"><br><br>
+        <input type="tel" name="" id="" placeholder="Your Phone">
+        <input type="email" name="" id="" placeholder="Your Email"><br><br>
+        <textarea name="" id="" cols="49" placeholder="Wrtie something..."></textarea><br><br>
+        <input type="submit" value="Send a Message">
+      </div>
+    </div>
+  </div>
+</div>
+<footer>
+  <div class="container-fluid text-center footer">
+    <div class="row">
+      <div class="col-md-3 d-flex flex-column gap-4">
+        <h2>Car<span class="text-warning">Rental</span></h2>
+        <p class="text-secondary">Car Is Where Early Adopters And Innovation Seekers Find Lively Imaginative Tech.</p>
+        <div class="icons d-flex gap-4 text-warning justify-content-center">
+          <p><i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-linkedin"></i>
+            <i class="fa-brands fa-youtube"></i>
+
+          </p>
+        </div>
+      </div>
+      <div class="col-md-3 d-flex flex-column gap-3 quick">
+        <h4 class="text-warning">Quick links</h4>
+        <a href="">About us</a>
+        <a href="">Our srvices</a>
+        <a href="">Our blog</a>
+        <a href="">Contact us</a>
+      </div>
+      <div class="col-md-3 quicks d-flex flex-column">
+        <h4 class="text-warning pb-3">Services</h4>
+        <p>Your Reliable Ride</p>
+        <p>Express Shuttle</p>
+        <p>Travel in Style</p>
+        <p>Rental List</p>
+        <p>Dash Transport</p>
+      </div>
+      <div class="col-md-3 d-flex flex-column gap-3 quicks">
+        <h4 class="text-warning">Contact Us</h4>
+        <p><i class="fa-solid fa-location-dot text-warning"></i>
+4140 Parker Rd. Allentown, New
+Mexico 31134</p>
+<p><i class="fa-solid fa-phone-volume text-warning"></i>&nbsp; (219) 555-0114</p>
+<p><i class="fa-solid fa-message text-warning"></i>
+ &nbsp; carrental@gmail.com</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="rights text-center text-secondary">
+  <p>© All Rights Reserved. Made By Tahreem Kamran</p>
+</div>
+<script>
+  let hasStarted = false;
+
+function startCounters() {
+  if (hasStarted) return;
+  hasStarted = true;
+
+  const counters = document.querySelectorAll('.count');
+  const speed = 200;
+
+  counters.forEach(counter => {
+    const update = () => {
+      const target = +counter.getAttribute('data-target');
+      const current = +counter.innerText;
+      const increment = target / speed;
+
+      if (current < target) {
+        counter.innerText = Math.ceil(current + increment);
+        setTimeout(update, 20);
+      } else {
+        counter.innerText = target.toLocaleString();
+      }
+    };
+    update();
+  });
+}
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      startCounters();
+    }
+  });
+}, { threshold: 0.5 });
+
+observer.observe(document.querySelector('.counter-section'));
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
